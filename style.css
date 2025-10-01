@@ -1,0 +1,81 @@
+head {
+    background-color: aqua;
+    border: 10px;
+        
+}
+
+
+footer{
+    color: crimson;
+}
+
+body {
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    margin: 0px auto;
+    background-color: rgb(11, 11, 11)
+    
+}
+
+table {
+    width: 80%;
+    border-collapse: collapse;
+    margin: 20px, 0px;
+    color: crimson; 
+    font-style: italic;
+    margin: 20px;
+}
+
+form {
+   color: crimson;
+    font-style: italic;
+    margin: 20px;
+}
+
+h2{
+     color: crimson;
+     border: 35px;
+    font-size: 36px;
+}
+
+
+ul{
+    color: crimson;
+    font-style: italic;
+    margin: 20px;
+}
+
+
+a{
+    color: crimson;
+}
+
+th,
+td {
+    padding: 8px, 10px;
+    text-align: justify;
+}
+
+.titulo {
+    color: crimson;
+    font-size: 36px;
+    text-align: center;
+}
+
+
+
+#descripcion {
+    color: crimson;
+    font-style: italic;
+    text-align: justify;
+}
+
+.foto{
+    border-radius: 10px;
+    border-style: double;
+}
+
+img{
+    background-color: rgba(240, 248, 255, 0.297);
+    background-size: 60px;
+    border-radius: 20px;
+}
